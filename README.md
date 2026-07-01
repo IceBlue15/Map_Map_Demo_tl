@@ -27,7 +27,7 @@ Pipapo Games 制作の地図作りゲーム、『Map Map - A Game About Maps Dem
 3. 解凍したファイルをすべて、ゲームのインストールフォルダに上書きコピーしてください。
 
    **ゲームフォルダの場所（Steam の場合）:**
-   Steam ライブラリ → Map Map - A Game About Maps Demo を右クリック → 管理 → ローカルファイルを閲覧こうしｎ
+   Steam ライブラリ → Map Map - A Game About Maps Demo を右クリック → 管理 → ローカルファイルを閲覧
 
    `Map Map.exe` があるフォルダが展開先です。
 
